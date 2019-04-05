@@ -1,0 +1,2 @@
+- Pilnujemy siebie nawzajem, szczególnie przed labką sprawdzamy czy wszystko jest w porządku
+- Dokładniej czytamy polecenia 
